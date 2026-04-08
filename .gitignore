@@ -1,0 +1,10 @@
+# Ignore these folders
+data/
+output/
+
+# Ignore ipynb_checkpoints
+.ipynb_checkpoints
+
+
+# Ignore these files
+config.py
